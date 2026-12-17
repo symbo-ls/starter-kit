@@ -1,4 +1,5 @@
 export default {
+  useAI: null,
   useReset: true,
   useVariable: true,
   useFontImport: true,
